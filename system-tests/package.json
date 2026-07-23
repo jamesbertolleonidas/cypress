@@ -75,7 +75,7 @@
     "mochawesome-7.1.4": "npm:mochawesome@7.1.4",
     "mocked-env": "1.2.4",
     "mockery": "2.1.0",
-    "morgan": "1.9.1",
+    "morgan": "1.11.0",
     "multer": "2.0.2",
     "nock": "13.2.9",
     "proxyquire": "2.1.3",
