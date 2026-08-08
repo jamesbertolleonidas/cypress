@@ -13,8 +13,8 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@angular/common": "^18.0.0",
-    "@angular/core": "^18.0.0",
+    "@angular/common": "^22.1.1",
+    "@angular/core": "^22.1.1",
     "@angular/platform-browser-dynamic": "^18.0.0",
     "@cypress/mount-utils": "0.0.0-development",
     "rollup": "^4.24.4",
