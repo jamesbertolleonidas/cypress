@@ -66,7 +66,7 @@
     "globby": "^11.1.0",
     "https-proxy-agent": "3.0.1",
     "human-interval": "1.0.0",
-    "image-size": "1.2.1",
+    "image-size": "2.0.2",
     "jose": "^4.15.5",
     "lazy-ass": "1.6.0",
     "lodash": "^4.17.21",
