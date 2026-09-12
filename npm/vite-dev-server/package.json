@@ -27,7 +27,7 @@
     "vite-6": "npm:vite@^6.4.0",
     "vite-7": "npm:vite@^7.1.5",
     "vite-8": "npm:vite@^8.0.7",
-    "vitest": "2.1.9"
+    "vitest": "4.1.11"
   },
   "peerDependencies": {
     "cypress": ">=15.0.0"
