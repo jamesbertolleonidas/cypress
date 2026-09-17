@@ -37,7 +37,7 @@
     "devtools-protocol": "0.0.1575685",
     "resolve-pkg": "2.0.0",
     "rimraf": "6.1.1",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.11"
   },
   "files": [
     "browser/",
